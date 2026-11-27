@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sessions Archive — sonaré</title>
+
+    <link rel="stylesheet" href="archive.css">
+</head>
+
+<body>
+
+    <header class="archive-header">
+        <a href="index.html" class="archive-logo" aria-label="sonaré home">
+            <img src="assets/sonare_symbol.png" alt="sonaré">
+        </a>
+
+        <a href="index.html#sessions" class="archive-back">
+            BACK TO HOME
+        </a>
+    </header>
+
+    <main>
+
+        <section class="archive-intro"> 
+
+            <h1>
+                ARCHIVE<span class="archive-period"></span>
+            </h1>
+
+            <p>Every session. Every artist.</p>
+        </section>
+
+        <section class="archive-content">
+
+            <div class="archive-controls">
+
+                <label class="archive-filter">
+
+                    <select id="archiveSeason">
+                        <option value="all">ALL SEASONS</option>
+                    </select>
+                </label>
+
+                <label class="archive-search">
+
+                    <input
+                        id="archiveSearch"
+                        type="search"
+                        placeholder="SEARCH ARTISTS / EPISODES"
+                    >
+                </label>
+
+                <div class="archive-results">
+                    <span id="archiveCount">00 SESSIONS</span>
+                </div>
+            </div>
+
+            
+
+            <div class="archive-grid" id="archiveGrid"></div>
+
+            <p class="archive-empty" id="archiveEmpty" hidden>
+                NO SESSIONS FOUND.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="archive-footer">
+
+        <a
+            class="archive-footer-logo"
+            href="index.html"
+            aria-label="sonaré home"
+        >
+            sonaré
+        </a>
+
+        <div class="archive-footer-links">
+
+            <a
+                href="https://www.instagram.com/sonare.wav/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                instagram
+            </a>
+
+            <a href="mailto:sonare.wav@gmail.com">
+                contact
+            </a>
+
+        </div>
+
+        <div class="archive-footer-bottom">
+            <span>© 2026 sonaré</span>
+        </div>
+
+    </footer>
+
+    <!-- FULL-SCREEN VIDEO PLAYER -->
+
+    <div class="archive-player" id="archivePlayer" aria-hidden="true">
+
+        <button
+            class="archive-player-close"
+            id="archivePlayerClose"
+            type="button"
+            aria-label="Close video"
+        >
+            ✕
+        </button>
+
+        <video
+            id="archiveVideo"
+            controls
+            playsinline
+            preload="none"
+        ></video>
+
+    </div>
+
+    <script src="archive.js"></script>
+
+</body>
+</html>

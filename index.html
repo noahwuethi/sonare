@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="sonaré is an independent music platform for emerging sound.">
+
+    <title>sonaré — independent music platform</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <!-- =========================
+         NAVIGATION
+    ========================== -->
+
+    <header class="navbar">
+
+        <a class="nav-logo" href="#home" aria-label="sonaré_home"> 
+            <img src="assets/sonare_symbol.png" alt="">
+        </a>
+
+        <div class="header-signal">
+
+            <a
+                href="#discover"
+                class="header-signal-link"
+                aria-label="Go to Discover"
+            >
+                <span class="header-signal-dot"></span>
+
+                <span
+                    class="header-signal-text"
+                    data-en="SIGNAL ACTIVE"
+                    data-de="SIGNAL AKTIV"
+                >
+                    SIGNAL ACTIVE
+                </span>
+            </a>
+
+        </div>   
+
+        <nav id="mobile-menu">
+
+            <a
+               href="#sessions"
+                data-en="sessions"
+                data-de="sessions"
+            >
+                sessions
+            </a>
+
+            <a
+                href="#discover"
+                data-en="discover"
+                data-de="entdecken"
+            >
+                discover
+            </a>
+
+            <a
+                href="#artists"
+                data-en="artists"
+                data-de="artists"
+            >
+                artists
+            </a>
+
+
+           <a
+                href="#about"
+                data-en="about"
+                data-de="über uns"
+            >
+                about
+            </a>
+
+            <a
+                href="#apply"
+                data-en="apply"
+                data-de="bewerben"
+            >
+                apply
+            </a>
+
+        </nav>
+
+        <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+        >
+            <span></span>
+            <span></span>
+        </button>        
+
+    </header>
+
+
+    <main>
+
+
+ <!-- =========================
+     HERO
+========================== -->
+
+<section id="home" class="hero">
+
+    <div class="hero-center hero-reveal">
+
+        <!-- SONAR PULSE -->
+        <div class="sonar-pulse" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+
+        <!-- SONARÉ LOGO -->
+        <a
+            href="#sessions"
+            class="hero-logo-link"
+            aria-label="Explore sonaré sessions"
+        >
+            <img
+                class="hero-logo"
+                src="assets/sonare_logo.png"
+                alt="sonaré"
+            >
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SESSIONS ================= -->
+
+<section id="sessions" class="season">
+
+    <div class="section-header">
+        <span>SESSIONS</span>
+        <span>sonaré</span>
+    </div>
+
+    <div class="sessions-top">
+
+        <h2
+            data-en="Latest Sessions"
+            data-de="Neueste Sessions"
+        >
+            Latest Sessions
+        </h2>
+
+        <div class="sessions-navigation">
+
+            <span class="sessions-counter">
+                <span id="sessionCurrent">01</span>
+                /
+                <span id="sessionTotal">03</span>
+            </span>
+
+            <button
+                class="sessions-arrow"
+                id="sessionsPrev"
+                type="button"
+                aria-label="Previous sessions"
+            >
+                ←
+            </button>
+
+            <button
+                class="sessions-arrow"
+                id="sessionsNext"
+                type="button"
+                aria-label="Next sessions"
+            >
+                →
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- RELEASED SESSIONS -->
+
+    <div
+        class="sessions-carousel"
+        id="sessionsCarousel"
+        aria-label="Released sonaré sessions"
+    ></div>
+
+
+    <!-- UPCOMING SESSIONS -->
+
+    <div class="sessions-upcoming" id="sessionsUpcoming">
+
+        <div class="sessions-upcoming-heading">
+            <span data-en="UP NEXT" data-de="ALS NÄCHSTES">
+                UP NEXT
+            </span>
+
+            <span id="upcomingSeason">Season 01</span>
+        </div>
+
+        <div id="upcomingSessionsList"></div>
+
+    </div>
+
+    <div class="sessions-bottom">
+
+        <a
+            href="archive.html"
+            class="sessions-archive-link"
+            data-en="VIEW FULL ARCHIVE"
+            data-de="GESAMTES ARCHIV ANSEHEN"
+        >
+            VIEW FULL ARCHIVE 
+        </a>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     DISCOVER
+========================== -->
+
+<section class="discover-section" id="discover">
+
+    <div class="section-label">
+
+        <span
+            data-en="DISCOVER"
+            data-de="ENTDECKEN"
+        >
+            DISCOVER
+        </span>
+
+        <span>sonaré</span>
+
+    </div>
+
+
+    <div class="discover-stage">
+
+        <!-- INITIAL STATE -->
+
+        <div class="discover-state discover-start active">
+
+            <div
+                class="discover-sonar"
+                id="discoverSonar"
+                role="button"
+                tabindex="0"
+                aria-label="Find a signal"
+            >
+                <div class="discover-dot"></div>
+        </div>
+
+            <button
+                class="discover-button"
+                id="findSignal"
+                type="button"
+                data-en="FIND A SIGNAL"
+                data-de="FINDE EIN SIGNAL"
+            >
+                FIND A SIGNAL
+            </button>
+
+            <p
+                class="discover-description"
+                data-en="Discover through sound."
+                data-de="Entdecke durch Sound."
+            >
+                Discover through sound.
+            </p>
+
+        </div>
+
+
+        <!-- SEARCHING STATE -->
+
+        <div class="discover-state discover-searching">
+
+            <div class="discover-radar" aria-hidden="true">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+                <div class="discover-radar-dot"></div>
+
+            </div>
+
+            <span
+                class="discover-searching-text"
+                data-en="searching for a signal..."
+                data-de="suche nach einem Signal..."
+            >
+                searching for a signal...
+            </span>
+
+        </div>
+
+
+        <!-- SIGNAL FOUND -->
+
+        <div class="discover-state discover-found">
+
+            <span class="signal-number">
+                SIGNAL 001
+            </span>
+
+
+            <button
+                class="signal-play"
+                id="signalPlay"
+                type="button"
+                aria-label="Play discovered signal"
+            >
+                <span class="signal-play-icon">▶</span>
+
+                <span
+                    class="signal-play-text"
+                    data-en="play the signal"
+                    data-de="Signal abspielen"
+                >
+                    play the signal
+                </span>
+            </button>
+
+
+            <div class="signal-progress">
+
+                <span id="signalCurrent">
+                    00:00
+                </span>
+
+                <div class="signal-progress-line">
+                    <div
+                        class="signal-progress-fill"
+                        id="signalProgressFill"
+                    ></div>
+                </div>
+
+                <span id="signalDuration">
+                    00:00
+                </span>
+
+            </div>
+
+
+            <button
+                class="signal-reveal"
+                id="revealArtist"
+                type="button"
+                data-en="REVEAL ARTIST"
+                data-de="ARTIST ZEIGEN"
+            >
+                REVEAL ARTIST
+            </button>
+
+        </div>
+
+
+        <!-- ARTIST REVEALED -->
+
+        <div class="discover-state discover-revealed">
+
+            <span class="signal-number">
+                SIGNAL 001
+            </span>
+
+            <div class="discovered-artist">
+
+                <span
+                    class="discovered-label"
+                    data-en="signal identified"
+                    data-de="Signal identifiziert"
+                >
+                    signal identified
+                </span>
+
+                <h2 id="discoveredArtistName">
+                    Leo Jakob
+                </h2>
+
+                <span id="discoveredEpisode">
+                    S01:E01
+                </span>
+
+            </div>
+
+
+            <div class="discover-actions">
+
+                <a
+                   href="#sessions"
+                   class="discover-session-link"
+                  id="discoveredSessionLink"
+                  data-en="enter session"
+                  data-de="Session ansehen"
+              >
+                 enter session
+              </a>
+
+              <button
+                  class="discover-profile"
+                  id="discoverArtistProfile"
+                  type="button"
+                 data-en="artist profile"
+                 data-de="Artist-Profil"
+             >
+                 artist profile
+              </button>
+
+             <button
+                    class="discover-again"
+                    id="discoverAgain"
+                    type="button"
+                    data-en="find another signal"
+                    data-de="weiteres Signal finden"
+                >
+                    find another signal
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- AUDIO -->
+
+        <audio
+            id="discoveryAudio"
+            preload="metadata"
+        ></audio>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     ARTISTS
+========================== -->
+
+<section class="artists-section" id="artists">
+
+    <div class="section-label">
+        <span>ARTISTS</span>
+        <span>SONARÉ</span>
+    </div>
+
+    <div class="artists-intro reveal">
+        <h2
+            data-en="Artists on sonaré."
+            data-de="Artists bei sonaré."
+        >
+            Artists on sonaré.
+        </h2>
+    </div>
+
+    <div class="artists-grid">
+
+        <button
+            class="artist-card reveal"
+            data-profile="leoProfile"
+            aria-label="Read about Leo Jakob"
+        >
+
+            <div class="artist-image">
+
+                <img
+                    src="assets/artists/leo-jakob.jpg"
+                    alt="Leo Jakob"
+                >
+
+                <div class="artist-red"></div>
+
+            </div>
+
+            <div class="artist-card-info">
+                <h3>Leo Jakob</h3>
+                <span>S01:E01</span>
+            </div>
+
+        </button>
+
+
+        <button
+            class="artist-card reveal"
+            data-profile="jayzoProfile"
+            aria-label="Read about JayZo"
+        >
+
+            <div class="artist-image">
+
+                <img
+                    src="assets/artists/jayzo.jpg"
+                    alt="JayZo"
+                >
+
+                <div class="artist-red"></div>
+
+            </div>
+
+            <div class="artist-card-info">
+                <h3>JayZo</h3>
+                <span>S01:E02</span>
+            </div>
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     ARTIST PROFILE
+========================== -->
+
+<div class="artist-profile" id="leoProfile">
+
+    <button
+        class="artist-profile-close"
+        aria-label="Close artist profile"
+    >
+        <span
+            data-en="close ×"
+            data-de="schließen ×"
+        >close ×</span>
+    </button>
+
+
+    <div class="artist-profile-layout">
+
+        <div class="artist-profile-image">
+
+            <img
+                src="assets/artists/leo-jakob.jpg"
+                alt="Leo Jakob"
+            >
+
+        </div>
+
+
+        <div class="artist-profile-content">
+
+            <span class="profile-label">
+                ARTIST 001
+            </span>
+
+            <h2>Leo Jakob</h2>
+
+
+            <div class="artist-bio">
+
+                <p
+                    data-en="For Winterthur-based artist Leo Jakob, music is everyday life, social criticism, emotional expression, and a way to paint a picture of himself and the place he calls home."
+                    data-de="Für den Winterthurer Künstler Leo Jakob ist Musik Alltag, Systemkritik, Gefühlsduselei und eine Möglichkeit, ein Bild von sich und seinem Zuhause zu zeichnen."
+                >
+                    Biography goes here.
+                </p>
+
+            </div>
+
+
+            <div class="artist-details">
+
+                <div>
+                    <span>SONARÉ SESSION</span>
+
+                    <a href="#sessions">
+                        S01:E01 →
+                    </a>
+                </div>
+
+
+                <div>
+                    <span>LISTEN / FOLLOW</span>
+                    
+                    <a href="https://open.spotify.com/intl-de/artist/2YM3EvcPWZQNTfVQ0KRYsY?si=8ZLhPMaBTemM1t7TkhXM8w">
+                        Spotify
+                    </a>
+
+                    <a href="https://music.apple.com/ch/artist/leo-jakob/1730432448?l=en-GB">
+                        Apple Music
+                    </a>
+
+                    <a href="https://www.instagram.com/leojakobsmusik/">
+                        Instagram
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<div class="artist-profile" id="jayzoProfile">
+
+    <button
+        class="artist-profile-close"
+        aria-label="Close artist profile"
+    >
+        <span
+            data-en="close ×"
+            data-de="schließen ×"
+        >close ×</span>
+    </button>
+
+
+    <div class="artist-profile-layout">
+
+        <div class="artist-profile-image">
+
+            <img
+                src="assets/artists/jayzo.jpg"
+                alt="JayZo"
+            >
+
+        </div>
+
+
+        <div class="artist-profile-content">
+
+            <span class="profile-label">
+                ARTIST 002
+            </span>
+
+            <h2>JayZo</h2>
+
+
+            <div class="artist-bio">
+
+                <p
+                    data-en="Biography goes here."
+                    data-de="Biografie folgt."
+                >
+                    Biography goes here.
+                </p>
+
+            </div>
+
+
+            <div class="artist-details">
+
+                <div>
+                    <span>SONARÉ SESSION</span>
+
+                    <a
+                        href="#sessions"
+                        data-en="S01:E02 — coming soon"
+                        data-de="S01:E02 — bald verfügbar"
+                    >
+                        S01:E02 — coming soon
+                    </a>
+                </div>
+
+
+                <div>
+                    <span>LISTEN / FOLLOW</span>
+
+                    <a href="https://open.spotify.com/intl-de/artist/2UkUHlVl52HRDoXc3tIMA4?si=z1Y6Wri-T-uLaaHnQeOTbg">
+                        Spotify
+                    </a>
+
+                    <a href="https://music.apple.com/ch/artist/jayzo/1894724176?l=en-GB">
+                        Apple Music
+                    </a>
+
+                    <a href="https://www.instagram.com/official_jayzo/">
+                        Instagram
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =========================
+     THE SIGNAL
+========================== -->
+
+<section id="signal" class="signal-section">
+
+    <div class="section-label">
+        <span>THE SIGNAL</span>
+        <span>sonaré</span>
+    </div>
+
+    <div class="signal-feature reveal">
+
+        <a
+            class="signal-cover"
+            href="https://open.spotify.com/playlist/5gSq0lNFQmU7fDs5JRInxn"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Listen to The Signal on Spotify"
+        >
+            <img
+                src="assets/signal-cover.jpg"
+                alt="The Signal playlist cover"
+            >
+        </a>
+
+        <div class="signal-info">
+
+            <span class="signal-eyebrow">
+                SONARÉ PLAYLIST / 001
+            </span>
+
+            <h2>THE SIGNAL</h2>
+
+            <p
+                data-en="A collection of music from artists featured on sonaré."
+                data-de="Eine Sammlung von Musik der Artists auf sonaré."
+            >
+                A collection of music from artists featured on sonaré.
+            </p>
+
+            <a
+                class="signal-link"
+                href="https://open.spotify.com/playlist/5gSq0lNFQmU7fDs5JRInxn"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-en="EXPLORE ON SPOTIFY"
+                data-de="AUF SPOTIFY ENTDECKEN"
+            >
+                EXPLORE ON SPOTIFY 
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+    ABOUT
+========================== -->
+
+<section id="about" class="about">
+
+
+    <div class="section-header">
+
+        <span>about</span>
+
+        <span>sonaré</span>
+
+    </div>
+
+
+    <div class="about-statement reveal">
+
+        <h2
+            data-en="About sonaré"
+            data-de="Über sonaré"
+        >
+            About sonaré
+        </h2>
+
+    </div>
+
+
+    <div class="about-content reveal">
+
+        <div class="about-copy">
+
+            <p
+                data-en="sonaré is an independent music platform built around discovery, collaboration and original music. A space for artists to share their sound, express their identity and connect with new audiences."
+                data-de="sonaré ist eine unabhängige Musikplattform, die sich der Entdeckung neuer Musik, der Zusammenarbeit mit Artists und der Schaffung origineller Musik widmet. Ein Raum, in dem Artists ihren eigenen Sound präsentieren, ihre Identität zum Ausdruck bringen und ein neues Publikum erreichen können."
+            >
+                sonaré is an independent music platform built around 
+                discovery, collaboration and original music. A space 
+                for artists to share their sound, express their identity 
+                and connect with new audiences.
+            </p>
+
+            <p
+                data-en="At the heart of sonaré is a simple idea: one artist, one original song, created together from the ground up. From production and creative direction to the final release, each collaboration is shaped around the artist and their individual sound."
+                data-de="Im Mittelpunkt von sonaré steht eine einfache Idee: ein Artist, ein eigener Song, gemeinsam von Grund auf geschaffen. Von der Produktion über die kreative Gestaltung bis hin zur Veröffentlichung wird jede Zusammenarbeit auf den Artist und seinen individuellen Sound abgestimmt."
+            >
+                At the heart of sonaré is a simple idea: one artist, 
+                one original song, created together from the ground up. 
+                From production and creative direction to the final 
+                release, each collaboration is shaped around the artist 
+                and their individual sound.
+            </p>
+
+            <p
+                data-en="Through these sessions, sonaré brings together different sounds, perspectives and communities. There are no boundaries of genre, background or recognition. Whether an artist is just starting out or already established, the focus remains the same: creating something original and giving it a space to be discovered."
+                data-de="Mit diesen Sessions bringt sonaré unterschiedliche Sounds, Perspektiven und Communities zusammen. Genre, Herkunft oder Bekanntheitsgrad spielen dabei keine Rolle. Ob ein Artist gerade erst anfängt oder bereits etabliert ist, der Fokus bleibt derselbe: etwas Eigenständiges schaffen und der Musik eine Plattform geben, auf der sie entdeckt werden kann."
+            >
+                Through these sessions, sonaré brings together different 
+                sounds, perspectives and communities. There are no b
+                oundaries of genre, background or recognition. Whether 
+                an artist is just starting out or already established, 
+                the focus remains the same: creating something original 
+                and giving it a space to be discovered.
+            </p>
+
+            <p
+                data-en="The name sonaré draws from the Latin word sonare, meaning “to sound” or “to resound”, and the Portuguese word sonhar, meaning “to dream”. Together, they reflect the idea behind the platform: discovering new sounds, giving artists a voice and creating space for their music to reach beyond what they already know."
+                data-de="Der Name sonaré leitet sich vom lateinischen Wort sonare ab, das «klingen» oder «ertönen» bedeutet, sowie vom portugiesischen Wort sonhar, das für «träumen» steht. Gemeinsam spiegeln sie die Idee hinter der Plattform wider: neue Sounds entdecken, Artists eine Stimme geben und ihrer Musik die Möglichkeit eröffnen, über ihr bisheriges Umfeld hinaus gehört zu werden."
+            >
+                The name sonaré draws from the Latin word sonare, 
+                meaning “to sound” or “to resound”, and the 
+                Portuguese word sonhar, meaning “to dream”. Together, 
+                they reflect the idea behind the platform: discovering 
+                new sounds, giving artists a voice and creating space 
+                for their music to reach beyond what they already know.        
+            </p>
+
+            <p
+                data-en="sonaré was founded and created by nowdayzz, with the vision of building an independent space where original music, artistic identity and discovery come together."
+                data-de="sonaré wurde vom Musikproduzenten nowdayzz gegründet und ins Leben gerufen, mit der Vision einen unabhängigen Raum zu schaffen, in dem originelle Musik, künstlerische Identität und musikalische Entdeckungen zusammenkommen."
+            >
+                sonaré was founded and created by music producer 
+                nowdayzz, with the vision of building an independent 
+                space where original music, artistic identity and 
+                discovery come together.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- RED BRAND MARK -->
+    <div class="brand-mark" id="brandMark">
+        <img src="assets/sonare_symbol.png" alt="">
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+APPLY
+========================== -->
+
+<section class="apply-section" id="apply">
+
+    <div class="section-label">
+        <span>APPLY</span>
+        <span>sonaré</span>
+    </div>
+
+
+    <div class="apply-heading reveal">
+
+        <h2
+            data-en="Let us hear you."
+            data-de="Lass uns dich hören."
+        >
+            Let us hear you.
+        </h2>
+
+    </div>
+
+
+    <form class="apply-form reveal" id="applyForm">
+
+        <div class="apply-honeypot" aria-hidden="true">
+        <label for="companyWebsite">Company website</label>
+        <input
+            type="text"
+            id="companyWebsite"
+            name="companyWebsite"
+            tabindex="-1"
+            autocomplete="off"
+        >
+        </div>        
+
+
+        <div class="form-field">
+
+            <label
+                for="artistName"
+                data-en="Artist / project name"
+                data-de="Artist / Projektname"
+            >
+                Artist / project name
+            </label>
+
+            <input
+                type="text"
+                id="artistName"
+                name="artistName"
+                autocomplete="name"
+                required
+            >
+
+        </div>
+
+
+        <div class="form-field">
+
+            <label for="artistEmail">
+                Email
+            </label>
+
+            <input
+                type="email"
+                id="artistEmail"
+                name="email"
+                autocomplete="email"
+                required
+            >
+
+        </div>
+
+
+        <div class="form-field">
+
+            <label for="socials">
+                Instagram / TikTok / Website
+            </label>
+
+            <input
+                type="text"
+                id="socials"
+                name="socials"
+                placeholder="@yourname or link"
+                data-placeholder-en="@yourname or link"
+                data-placeholder-de="@deinname oder Link"
+            >
+
+        </div>
+
+
+        <div class="form-field form-message">
+
+            <label
+                for="aboutArtist"
+                data-en="Tell us about yourself"
+                data-de="Erzähl uns von dir"
+            >
+                Tell us about yourself
+            </label>
+
+            <textarea
+                id="aboutArtist"
+                name="aboutArtist"
+                rows="4"
+                placeholder="Your sound, where you're from, what you're working on..."
+                data-placeholder-en="Your sound, where you're from, what you're working on..."
+                data-placeholder-de="Dein Sound, woher du kommst, woran du gerade arbeitest..."
+            ></textarea>
+
+        </div>
+
+
+        <div class="form-field">
+
+            <label
+                for="musicLink"
+                data-en="Music link"
+                data-de="Musik-Link"
+            >
+                Music link
+            </label>
+
+            <input
+                type="url"
+                id="musicLink"
+                name="musicLink"
+                placeholder="Spotify, SoundCloud, YouTube..."
+                data-placeholder-en="Spotify, SoundCloud, YouTube..."
+                data-placeholder-de="Spotify, SoundCloud, YouTube..."
+            >
+
+        </div>
+
+
+        <div class="demo-upload">
+
+            <span
+                class="upload-label"
+                data-en="Upload a demo"
+                data-de="Demo hochladen"
+            >
+                Upload a demo
+            </span>
+
+
+            <label class="upload-box" for="demoFile">
+
+                <span class="upload-plus">+</span>
+
+                <span
+                    class="upload-main"
+                    data-en="Drop a demo here or choose a file"
+                    data-de="Demo hier ablegen oder Datei auswählen"
+                >
+                    Drop a demo here or choose a file
+                </span>
+
+                <span class="upload-info">
+                    MP3 / WAV / M4A
+                </span>
+
+            </label>
+
+
+            <input
+                type="file"
+                id="demoFile"
+                name="demo"
+                accept=".mp3,.wav,.m4a,audio/*"
+                hidden
+            >
+
+
+            <p
+                class="selected-file"
+                id="selectedFile"
+                data-en="No file selected"
+                data-de="Keine Datei ausgewählt"
+            >
+                No file selected
+            </p>
+
+        </div>
+
+
+        <div class="form-footer">
+
+            <p
+                data-en="By submitting, you agree that sonaré may review your music <br> and contact you regarding your application."
+                data-de="Mit dem Absenden stimmst du zu, dass sonaré deine Musik anhören <br> und dich bezüglich deiner Bewerbung kontaktieren darf."
+            >
+                By submitting, you agree that sonaré may
+                review your music and contact you regarding
+                your application.
+            </p>
+
+
+            <button
+                type="submit"
+                class="submit-application"
+                data-en="Submit application →"
+                data-de="Bewerbung senden →"
+            >
+                Submit application →
+            </button>
+
+        </div>
+
+
+        <p class="form-status" id="formStatus"></p>
+
+
+    </form>
+
+</section>
+
+
+</main>
+<!-- =========================
+     VIDEO PLAYER
+========================== -->
+
+<div class="video-player" id="videoPlayer">
+
+    <button
+     class="player-close"
+      id="closePlayer"
+       aria-label="Close video"
+    >
+      <span
+          data-en="close ×"
+         data-de="schließen ×"
+     >
+         close ×
+        </span>
+    </button>
+
+
+    <div class="player-video">
+
+        <video
+            id="episodeVideo"
+            controls
+            playsinline
+            preload="metadata"
+        >
+            <source
+                src="assets/video/leo-jakob.mp4"
+                type="video/mp4"
+            >
+
+            Your browser does not support video playback.
+        </video>
+
+    </div>
+
+
+    <div class="player-info">
+
+        <div>
+            <span>S01:E01</span>
+            <h3>Leo Jakob</h3>
+        </div>
+
+        <span>sonaré</span>
+
+    </div>
+
+</div>
+
+ <!-- =========================
+     FOOTER
+========================== -->
+
+<footer>
+
+    <a
+        class="footer-logo"
+        href="#home"
+        aria-label="Back to top"
+    >
+        sonaré
+    </a>
+
+
+    <div class="footer-links">
+
+        <a
+            href="https://www.instagram.com/sonare.wav/"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            instagram
+        </a>
+
+        <a href="#" target="_blank" rel="noopener noreferrer">
+            spotify
+        </a>
+
+        <a href="#" target="_blank" rel="noopener noreferrer">
+            apple music
+        </a>
+
+        <a href="#" target="_blank" rel="noopener noreferrer">
+            youtube
+        </a>
+
+        <a href="mailto:sonare.wav@gmail.com">
+            contact
+        </a>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <div class="language-switch">
+
+            <button
+                class="lang-btn active"
+                data-lang="en"
+                type="button"
+            >
+                EN
+            </button>
+
+            <span>/</span>
+
+            <button
+                class="lang-btn"
+                data-lang="de"
+                type="button"
+            >
+                DE
+            </button>
+
+        </div>
+
+
+        <span>© 2026 sonaré</span>
+
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
