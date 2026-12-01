@@ -1,0 +1,42 @@
+{
+  "sessions": [
+    {
+      "episode": "S01:E01",
+      "season": "01",
+      "artist": "Leo Jakob",
+      "slug": "leo-jakob",
+      "thumbnail": "assets/sessions/leo-jakob.jpg",
+      "video": "assets/video/leo-jakob.mp4",
+      "profile": "leoProfile",
+      "status": "released",
+      "releaseDate": "2026-01-01",
+      "links": {
+        "spotify": "https://open.spotify.com/",
+        "appleMusic": "",
+        "youtube": ""
+    }
+    },
+    {
+      "episode": "S01:E02",
+      "season": "01",
+      "artist": "JayZo",
+      "slug": "jayzo",
+      "thumbnail": "",
+      "video": "",
+      "profile": "jayzoProfile",
+      "status": "upcoming",
+      "releaseDate": null
+    },
+    {
+      "episode": "S01:E03",
+      "season": "01",
+      "artist": "To be announced",
+      "slug": "",
+      "thumbnail": "",
+      "video": "",
+      "profile": "",
+      "status": "upcoming",
+      "releaseDate": null
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+    "artists": [
+        {
+            "artist": "Leo Jakob",
+            "episode": "S01:E01",
+            "folder": "leo-jakob",
+            "profile": "leoProfile",
+            "released": true,
+            "snippets": [
+                "01.mp3",
+                "02.mp3",
+                "03.mp3"
+            ]
+        },
+        {
+            "artist": "JayZo",
+            "episode": "S01:E02",
+            "folder": "jayzo",
+            "profile": "jayzoProfile",
+            "released": false,
+            "snippets": [
+                "01.mp3",
+                "02.mp3",
+                "03.mp3"
+            ]
+        }
+    ]
+}
