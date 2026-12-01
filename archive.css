@@ -471,3 +471,19 @@ select {
 .archive-music-links a:focus-visible {
     color: var(--red);
 }
+
+/* =========================================
+   YOUTUBE ARCHIVE PLAYER
+========================================= */
+
+.archive-player iframe {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    max-height: 80vh;
+    margin: 0 auto;
+    border: 0;
+    background: #0a0a0a;
+}

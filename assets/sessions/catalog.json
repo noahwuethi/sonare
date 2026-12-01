@@ -6,24 +6,24 @@
       "artist": "Leo Jakob",
       "slug": "leo-jakob",
       "thumbnail": "assets/sessions/leo-jakob.jpg",
-      "video": "assets/video/leo-jakob.mp4",
+      "video": "https://www.youtube.com/embed/Sh1OK4kF154",
       "profile": "leoProfile",
       "status": "released",
-      "releaseDate": "2026-01-01",
+      "releaseDate": "2026-10-26",
       "links": {
-        "spotify": "https://open.spotify.com/",
-        "appleMusic": "",
-        "youtube": ""
-    }
+        "spotify": "https://open.spotify.com/intl-de/track/6Uxpjfa45JV33h9c0cFfIX?si=020edd1bd35e42d0",
+        "appleMusic": "https://music.apple.com/ch/album/ich-bleib-immer-gleich-sonar%C3%A9-1-1/6838654670?i=6838654671",
+        "youtube": "https://www.youtube.com/watch?v=Sh1OK4kF154"
+      }
     },
     {
       "episode": "S01:E02",
       "season": "01",
-      "artist": "JayZo",
-      "slug": "jayzo",
+      "artist": "To be announced",
+      "slug": "",
       "thumbnail": "",
       "video": "",
-      "profile": "jayzoProfile",
+      "profile": "",
       "status": "upcoming",
       "releaseDate": null
     },

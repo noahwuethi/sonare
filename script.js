@@ -63,23 +63,22 @@ function openSessionPlayer(source) {
 
     if (!source) return;
 
-    episodeVideo.src = source;
+    const url = new URL(source);
+    url.searchParams.set("autoplay", "1");
+    url.searchParams.set("playsinline", "1");
+
+    episodeVideo.src = url.href;
 
     videoPlayer.classList.add("active");
 
     document.body.classList.add("player-open");
-
-    episodeVideo.play().catch(() => {});
 
 }
 
 
 function hidePlayer() {
 
-    episodeVideo.pause();
-
-    episodeVideo.removeAttribute("src");
-    episodeVideo.load();
+    episodeVideo.src = "about:blank";
 
     videoPlayer.classList.remove("active");
 
@@ -277,10 +276,10 @@ applyForm.addEventListener("submit", async (event) => {
 
     if (file) {
 
-        if (file.size > 5 * 1024 * 1024) {
+        if (file.size > MAX_FILE_SIZE) {
             formStatus.textContent = applyMessage(
-                "For now, please choose a demo smaller than 5 MB.",
-                "Bitte wähle vorerst ein Demo unter 5 MB."
+                "File is too large. Maximum size: 25 MB.",
+                "Datei zu gross. Maximale Grösse: 25 MB."
             );
             return;
         }

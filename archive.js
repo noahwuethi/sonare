@@ -176,24 +176,32 @@ function renderArchive() {
 /* ---------- VIDEO PLAYER ---------- */
 
 function openArchivePlayer(source) {
+
     if (!source) return;
 
-    archiveVideo.src = source;
+    const url = new URL(source);
+    url.searchParams.set("autoplay", "1");
+    url.searchParams.set("playsinline", "1");
+
+    archiveVideo.src = url.href;
+
     archivePlayer.classList.add("active");
     archivePlayer.setAttribute("aria-hidden", "false");
+
     document.body.classList.add("player-open");
 
-    archiveVideo.play().catch(() => {});
 }
 
+
 function closeArchivePlayer() {
-    archiveVideo.pause();
-    archiveVideo.removeAttribute("src");
-    archiveVideo.load();
+
+    archiveVideo.src = "about:blank";
 
     archivePlayer.classList.remove("active");
     archivePlayer.setAttribute("aria-hidden", "true");
+
     document.body.classList.remove("player-open");
+
 }
 
 archivePlayerClose.addEventListener("click", closeArchivePlayer);

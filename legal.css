@@ -1,0 +1,257 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&family=Nunito:wght@400;500;600&display=swap');
+
+@font-face {
+    font-family: "Supreme";
+    src: url("assets/fonts/Supreme-Medium.woff2") format("woff2");
+    font-weight: 500;
+    font-display: swap;
+}
+
+:root {
+    --red: #AD0000;
+    --black: #0A0A0A;
+    --off-white: #F4F2EC;
+    --grey: #656662;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    background: var(--off-white);
+    color: var(--black);
+    font-family: "Nunito", sans-serif;
+}
+
+a {
+    color: inherit;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.legal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.legal-logo img {
+    display: block;
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.legal-back {
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.legal-back:hover {
+    color: var(--red);
+}
+
+
+/* =========================================
+   INTRO
+========================================= */
+
+.legal-main {
+    padding: 90px 30px 120px;
+}
+
+.legal-intro {
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--black);
+}
+
+.legal-intro h1 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: clamp(48px, 10vw, 145px);
+    font-weight: 400;
+    line-height: 0.95;
+    letter-spacing: 0.025em;
+    overflow-wrap: break-word;
+}
+
+.period {
+    color: var(--red);
+}
+
+
+/* =========================================
+   LANGUAGE SWITCH
+========================================= */
+
+.language-switch {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 30px;
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+}
+
+.lang-btn {
+    border: none;
+    background: none;
+    font: inherit;
+    color: var(--grey);
+    cursor: pointer;
+}
+
+.lang-btn.active {
+    color: var(--red);
+}
+
+
+/* =========================================
+   LEGAL CONTENT
+========================================= */
+
+.legal-content {
+    max-width: 760px;
+    margin: 0 auto;
+    padding-top: 60px;
+}
+
+.legal-content section {
+    padding-bottom: 50px;
+    margin-bottom: 50px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.18);
+}
+
+.legal-number {
+    display: block;
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    color: var(--red);
+    margin-bottom: 12px;
+}
+
+.legal-content h2 {
+    font-family: "Supreme", "Inter", sans-serif;
+    font-size: clamp(30px, 4vw, 48px);
+    font-weight: 500;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.legal-content h3 {
+    font-family: "Supreme", "Inter", sans-serif;
+    font-size: 22px;
+    font-weight: 500;
+    margin-top: 40px;
+    margin-bottom: 15px;
+}
+
+.legal-content p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.legal-content a {
+    text-decoration-color: var(--red);
+    text-underline-offset: 4px;
+    overflow-wrap: anywhere;
+}
+
+.legal-content a:hover {
+    color: var(--red);
+}
+
+.legal-content .legal-updated {
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    color: var(--grey);
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.legal-footer {
+    background: var(--red);
+    color: var(--off-white);
+    padding: 35px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.footer-logo {
+    font-family: "Supreme", "Inter", sans-serif;
+    font-size: clamp(45px, 8vw, 90px);
+    font-weight: 500;
+    line-height: 1;
+    text-decoration: none;
+}
+
+.legal-footer span {
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .legal-header {
+        padding: 16px 20px;
+    }
+
+    .legal-logo img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .legal-main {
+        padding: 65px 20px 80px;
+    }
+
+    .legal-intro h1 {
+        font-size: clamp(42px, 10vw, 70px);
+    }
+
+    .legal-intro {
+        padding-bottom: 30px;
+    }
+
+    .legal-content {
+        padding-top: 40px;
+    }
+
+    .legal-content p {
+        font-size: 16px;
+        line-height: 1.65;
+    }
+
+    .legal-content h3 {
+        font-size: 20px;
+    }
+
+    .legal-footer {
+        padding: 30px 20px;
+    }
+
+}

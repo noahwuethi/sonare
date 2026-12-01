@@ -11,6 +11,8 @@
     <title>sonaré — independent music platform</title>
 
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="apple-touch-icon" href="assets/favicon.png">
 </head>
 
 
@@ -496,31 +498,6 @@
 
         </button>
 
-
-        <button
-            class="artist-card reveal"
-            data-profile="jayzoProfile"
-            aria-label="Read about JayZo"
-        >
-
-            <div class="artist-image">
-
-                <img
-                    src="assets/artists/jayzo.jpg"
-                    alt="JayZo"
-                >
-
-                <div class="artist-red"></div>
-
-            </div>
-
-            <div class="artist-card-info">
-                <h3>JayZo</h3>
-                <span>S01:E02</span>
-            </div>
-
-        </button>
-
     </div>
 
 </section>
@@ -598,93 +575,6 @@
                     </a>
 
                     <a href="https://www.instagram.com/leojakobsmusik/">
-                        Instagram
-                    </a>
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</div>
-
-
-
-<div class="artist-profile" id="jayzoProfile">
-
-    <button
-        class="artist-profile-close"
-        aria-label="Close artist profile"
-    >
-        <span
-            data-en="close ×"
-            data-de="schließen ×"
-        >close ×</span>
-    </button>
-
-
-    <div class="artist-profile-layout">
-
-        <div class="artist-profile-image">
-
-            <img
-                src="assets/artists/jayzo.jpg"
-                alt="JayZo"
-            >
-
-        </div>
-
-
-        <div class="artist-profile-content">
-
-            <span class="profile-label">
-                ARTIST 002
-            </span>
-
-            <h2>JayZo</h2>
-
-
-            <div class="artist-bio">
-
-                <p
-                    data-en="Biography goes here."
-                    data-de="Biografie folgt."
-                >
-                    Biography goes here.
-                </p>
-
-            </div>
-
-
-            <div class="artist-details">
-
-                <div>
-                    <span>SONARÉ SESSION</span>
-
-                    <a
-                        href="#sessions"
-                        data-en="S01:E02 — coming soon"
-                        data-de="S01:E02 — bald verfügbar"
-                    >
-                        S01:E02 — coming soon
-                    </a>
-                </div>
-
-
-                <div>
-                    <span>LISTEN / FOLLOW</span>
-
-                    <a href="https://open.spotify.com/intl-de/artist/2UkUHlVl52HRDoXc3tIMA4?si=z1Y6Wri-T-uLaaHnQeOTbg">
-                        Spotify
-                    </a>
-
-                    <a href="https://music.apple.com/ch/artist/jayzo/1894724176?l=en-GB">
-                        Apple Music
-                    </a>
-
-                    <a href="https://www.instagram.com/official_jayzo/">
                         Instagram
                     </a>
                 </div>
@@ -1099,19 +989,13 @@ APPLY
 
     <div class="player-video">
 
-        <video
+        <iframe
             id="episodeVideo"
-            controls
-            playsinline
-            preload="metadata"
-        >
-            <source
-                src="assets/video/leo-jakob.mp4"
-                type="video/mp4"
-            >
-
-            Your browser does not support video playback.
-        </video>
+            title="sonaré session"
+            allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+        ></iframe>
 
     </div>
 
@@ -1201,6 +1085,11 @@ APPLY
         <span>© 2026 sonaré</span>
 
     </div>
+    <a href="legal.html"
+    data-en="legal & privacy"
+    data-de="impressum & datenschutz">
+        legal & privacy
+    </a>
 
 </footer>
 

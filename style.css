@@ -3845,3 +3845,19 @@ h3,
     }
 
 }
+
+/* =========================================
+   YOUTUBE SESSION PLAYER
+========================================= */
+
+.player-video iframe {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    max-height: 75vh;
+    margin: 0 auto;
+    border: 0;
+    background: var(--black);
+}
